@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color:black;
+}
+
+.main {
+    background-image: url("assets/images/image.jpg");
+    height: 80vh;
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+}
+
+.box {
+    height: 100%;
+    /*80vh */
+    width: 100%;
+    opacity: 0.60;
+    background-color: black;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 80%;
+    /*80vh */
+    margin: auto;
+    padding: 20px 0;
+    position: relative;
+    z-index: 2;
+}
+
+nav img {
+    width: 150px;
+}
+
+nav button {
+    padding: 8px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.hero {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 15;
+    font-family: "Roboto", sans-serif;
+    gap: 10px;
+}
+
+.hero> :first-child {
+    font-size: 48px;
+    font-weight: 900;
+    text-align:center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 48px;
+    font-weight: 900;
+    text-align:center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 18px;
+    font-weight: 400;
+    text-align:center;
+}
