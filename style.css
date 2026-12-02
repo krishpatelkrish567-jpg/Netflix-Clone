@@ -82,3 +82,42 @@ nav button {
     font-weight: 400;
     text-align:center;
 }
+.sepration{
+    width:100%;
+    height:5px;
+    background-color:#312e2e;
+
+}
+
+.btn{
+    padding:3px 8px;
+    font-weight:bold;
+   background-color:white;
+}
+
+.btn-red{
+    background-color:red;
+    color:white;
+    padding:3px 24px;
+    font-size:20px;
+    border-radius:4px;
+}
+.main input{
+   padding:7px 101px 8px 14px;
+   font-weight:900;
+    font-size:12px;
+    border-radius:4px;
+    background-color:#0f0c0c;
+    border:1px solid rgba(246,238,238,0.5);
+}
+.btn-red-sm{
+    background-color:red;
+   color:white;
+}
+
+.hero buttons{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+}
