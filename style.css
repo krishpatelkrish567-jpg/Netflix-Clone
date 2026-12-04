@@ -134,4 +134,55 @@ nav button {
     margin-bottom:50px;
     margin-left:130px;
 }
+.movie-container{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding:20px 35px;
+}
+
+.movie-card1 img{
+    width:203px;
+    height:235px;
+    border:1px solid black;
+    border-radius:10px;
+    padding-left:112px;
+}
+
+.movie-card2 img{
+    width:203px;
+    height:235px;
+    border:1px solid black;
+    border-radius:10px;
+}
+
+.movie-card3 img{
+    width:203px;
+    height:235px;
+    border:1px solid black;
+    border-radius:10px;
+}
+
+.movie-card4 img{
+    width:203px;
+    height:235px;
+    border:1px solid black;
+    border-radius:10px;
+}
+
+.movie-card5 img{
+    width:203px;
+    height:235px;
+    border:1px solid black;
+    border-radius:10px;
+}
+.next-btn{
+    background-color: rgb(248 243 243 / 13%);
+    border:1px solid black;
+    border-radius:10px;
+    width:25px;
+}
+.next-btn span{
+    color:rgb(246 255 238 / 36%)
+}
 
