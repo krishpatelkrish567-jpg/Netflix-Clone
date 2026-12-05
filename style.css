@@ -119,6 +119,36 @@ nav button {
     background-color:red;
    color:white;
 }
+.more{
+   color:white;
+    font-weight:bolder;
+    font-size:22px;
+    margin-top:25px;
+    margin-bottom:-3px;
+    margin-left:130px;
+    font-family: "Roboto", sans-serif;
+}
+
+.more-reason{
+    display:flex;
+    gap:20px;
+    overflow-x:auto;
+    padding:20px 35px;
+}
+.tv{
+    min-height:200px;
+    padding:20px;
+     padding-left:115px;
+    background-color:#201d3f;
+   
+}
+.tv span{
+    color:white;
+    font-weight:bolder;
+    font-size:22px;
+    padding-left:115px;
+    background-color:#201d3f;
+}
 
 .hero buttons{
     display:flex;
