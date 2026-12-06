@@ -212,6 +212,95 @@ nav button {
     border-radius:10px;
     width:25px;
 }
+.more{
+   color:white;
+    font-weight:bolder;
+    font-size:22px;
+    margin-top:25px;
+    margin-bottom:-3px;
+    margin-left:130px;
+    font-family: "Roboto", sans-serif;
+}
+.more-reason{
+    display:flex;
+    gap:25px;
+    overflow-x:auto;
+    padding:20px 35px;
+}
+.tv {
+    margin-left:98px;
+    height:220px;
+    width:260px;
+   background: linear-gradient(135deg, #192044, #301b44);
+    border: 1px solid black;
+    border-radius: 18px;
+}
+.tv h2{
+    color:white;
+    font-weight: bolder;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.tv p{
+    color:white;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.offline{
+    height:220px;
+    width:260px;
+   background: linear-gradient(135deg, #192044, #301b44);
+    border: 1px solid black;
+    border-radius: 18px;
+}
+.offline h2{
+    color:white;
+    font-weight: bolder;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.offline p{
+    color:white;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.everywhere{
+     height:220px;
+    width:260px;
+   background: linear-gradient(135deg, #192044, #301b44);
+    border: 1px solid black;
+    border-radius: 18px;
+}
+.everywhere h2{
+     color:white;
+    font-weight: bolder;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.everywhere p{
+    color:white;
+    padding-top: 18px;
+    padding-left:15px;
+}
+.kids{
+     height:220px;
+    width:260px;
+   background: linear-gradient(135deg, #192044, #301b44);
+    border: 1px solid black;
+    border-radius: 18px;
+}
+.kids h2{
+         color:white;
+    font-weight: bolder;
+    padding-top: 18px;
+    padding-left:15px;
+}
+
+.kids p{
+    color:white;
+    padding-top: 18px;
+    padding-left:15px;
+}
 .next-btn span{
     color:rgb(246 255 238 / 36%)
 }
