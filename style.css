@@ -212,6 +212,9 @@ nav button {
     border-radius:10px;
     width:25px;
 }
+.next-btn span{
+    color:rgb(246 255 238 / 36%)
+}
 .more{
    color:white;
     font-weight:bolder;
@@ -426,7 +429,5 @@ nav button {
 .gkids span{
     padding-left:40px;
 }
-.next-btn span{
-    color:rgb(246 255 238 / 36%)
-}
+
 
