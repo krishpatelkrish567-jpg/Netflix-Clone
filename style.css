@@ -301,6 +301,131 @@ nav button {
     padding-top: 18px;
     padding-left:15px;
 }
+.question{
+    color:white;
+    margin-left:125px;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    margin-bottom:15px;
+}
+.wnetflix{
+    color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+.wnetflix span{
+    padding-left:40px;
+}
+
+.cost{
+    color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+.cost span{
+    padding-left:40px;
+}
+
+.watch{
+    color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+
+.watch span{
+     padding-left:40px;
+}
+
+.cancel{
+     color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+
+.cancel span{
+     padding-left:40px;
+}
+
+.wwatch{
+    color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+
+.wwatch span{
+    padding-left:40px;
+}
+
+.gkids{
+    color:white;
+    height:70px;
+    margin-left:120px;
+    border:1px solid black;
+    font-weight:bolder;
+    font-family: "Roboto", sans-serif;
+    font-size:22px;
+    background-color:rgb(40 46 50);
+    margin-right:265px;
+    box-sizing: border-box;
+    display:flex;
+    align-items: center;
+    margin-bottom:5px;
+}
+
+.gkids span{
+    padding-left:40px;
+}
 .next-btn span{
     color:rgb(246 255 238 / 36%)
 }
